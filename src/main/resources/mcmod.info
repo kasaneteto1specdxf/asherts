@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "auratrainer",
+    "name": "Aura Trainer",
+    "description": "Client-side aim training mod for singleplayer and multiplayer.",
+    "version": "1.0.0",
+    "mcversion": "1.8.9",
+    "url": "",
+    "updateUrl": "",
+    "authorList": [],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
